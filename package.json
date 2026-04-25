@@ -1,0 +1,29 @@
+{
+  "name": "verdadera-academia",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://ninyazmax.github.io/verdadera-academia",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "gh-pages": "^6.0.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "firebase": "^9.22.0",
+    "flowbite": "^4.0.1",
+    "flowbite-react": "^0.12.17",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.14.2",
+    "zustand": "^5.0.12"
+  }
+}
